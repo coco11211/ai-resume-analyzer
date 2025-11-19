@@ -1,0 +1,38 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="128" fill="url(#gradient)"/>
+  <defs>
+    <linearGradient id="gradient" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#667eea"/>
+      <stop offset="100%" stop-color="#764ba2"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Document -->
+  <rect x="128" y="80" width="256" height="352" rx="16" fill="white" opacity="0.95"/>
+
+  <!-- Lines representing text -->
+  <rect x="168" y="140" width="176" height="12" rx="6" fill="#667eea" opacity="0.6"/>
+  <rect x="168" y="170" width="140" height="10" rx="5" fill="#764ba2" opacity="0.5"/>
+  <rect x="168" y="195" width="160" height="10" rx="5" fill="#764ba2" opacity="0.5"/>
+
+  <!-- AI Brain/Circuit Icon -->
+  <circle cx="256" cy="280" r="60" fill="#667eea" opacity="0.2"/>
+  <circle cx="256" cy="280" r="40" fill="#667eea" opacity="0.3"/>
+  <circle cx="256" cy="280" r="20" fill="#667eea"/>
+
+  <!-- Connecting nodes -->
+  <circle cx="216" cy="260" r="8" fill="#764ba2"/>
+  <circle cx="296" cy="260" r="8" fill="#764ba2"/>
+  <circle cx="216" cy="300" r="8" fill="#764ba2"/>
+  <circle cx="296" cy="300" r="8" fill="#764ba2"/>
+
+  <!-- Lines connecting nodes -->
+  <line x1="236" y1="280" x2="216" y2="260" stroke="#764ba2" stroke-width="3"/>
+  <line x1="276" y1="280" x2="296" y2="260" stroke="#764ba2" stroke-width="3"/>
+  <line x1="236" y1="280" x2="216" y2="300" stroke="#764ba2" stroke-width="3"/>
+  <line x1="276" y1="280" x2="296" y2="300" stroke="#764ba2" stroke-width="3"/>
+
+  <!-- Checkmark/Score indicator -->
+  <circle cx="350" cy="380" r="32" fill="#10b981"/>
+  <path d="M335 380 L345 390 L365 370" stroke="white" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
